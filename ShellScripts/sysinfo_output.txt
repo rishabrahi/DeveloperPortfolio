@@ -1,0 +1,22 @@
+========================================
+ SYSTEM INFORMATION REPORT
+ Name: Rishab Rahi
+ Roll Number: 2601060139
+ Date: 2026-12-04 23:51:14
+========================================
+
+CPU Model : Intel(R) Core(TM) 5 210H
+CPU Cores : 12
+
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       534Mi       7.0Gi       4.1Mi       179Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 3 processes by CPU usage:
+    PID COMMAND         %CPU
+    507 zsh              0.0
+      1 systemd          0.0
+     55 systemd-udevd    0.0
+
+Report generated successfully.
